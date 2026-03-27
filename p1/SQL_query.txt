@@ -1,0 +1,5 @@
+# First condition
+SELECT * FROM mydb.products
+
+# Second condition
+SELECT name, phone FROM mydb.shippers
